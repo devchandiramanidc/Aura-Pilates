@@ -1,0 +1,41 @@
+{
+    "c5ef87e7-377b-4eeb-9641-be637adaac0a": {
+        "title": "Weekend Mat & Tibetan Sound Bath",
+        "date": "2026-11-14",
+        "time": "Saturday 10:00 AM - 12:00 PM",
+        "fee": "\u20b91,500",
+        "instructor": "Zara Fernandez & Tibetan Bowl Healer",
+        "description": "Immerse in 60 minutes of restorative Pilates Mat decompression followed by 60 minutes of vibrational sound frequency healing with 7 hand-hammered singing bowls.",
+        "image_url": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=800&q=80",
+        "created_at": "2026-11-08T02:55:36+05:30",
+        "id": "c5ef87e7-377b-4eeb-9641-be637adaac0a",
+        "updated_at": "2026-12-18T12:37:27+05:30",
+        "registered_user_ids": [
+            "d0cf54aa-1b0f-4758-a6b3-6e6f1b107edf"
+        ]
+    },
+    "cd05b14d-a3db-4634-8bbd-a7811297dadb": {
+        "title": "Reformer Jumpboard & Cardio Core Masterclass",
+        "date": "2026-11-20",
+        "time": "Sunday 11:30 AM - 01:00 PM",
+        "fee": "\u20b92,200",
+        "instructor": "Kabir Khanna (Lead Athletic Trainer)",
+        "description": "High-energy, low-impact cardiovascular training utilizing the padded jumpboard attachment on Balanced Body Studio Reformers. Build plyometric power while protecting joints.",
+        "image_url": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80",
+        "created_at": "2026-11-08T02:55:36+05:30",
+        "id": "cd05b14d-a3db-4634-8bbd-a7811297dadb",
+        "updated_at": "2026-11-08T02:55:36+05:30"
+    },
+    "009ce1a0-8dea-4c25-9e90-06033399a45d": {
+        "title": "Prenatal Pelvic Floor & Spine Resilience Clinic",
+        "date": "2026-11-28",
+        "time": "Saturday 04:00 PM - 05:30 PM",
+        "fee": "\u20b91,800",
+        "instructor": "Natasha Mehta (Women's Health Specialist)",
+        "description": "Safe, evidence-backed apparatus progressions tailored to second and third-trimester expectant mothers. Focus on pelvic sling stability, breathwork, and sacrum decompression.",
+        "image_url": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+        "created_at": "2026-11-08T02:55:36+05:30",
+        "id": "009ce1a0-8dea-4c25-9e90-06033399a45d",
+        "updated_at": "2026-11-08T02:55:36+05:30"
+    }
+}

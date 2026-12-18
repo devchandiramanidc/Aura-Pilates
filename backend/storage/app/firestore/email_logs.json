@@ -1,0 +1,164 @@
+{
+    "f5e39c99-2cb5-48c7-a47b-c853bf78d439": {
+        "email": "verify.whatsapp@aurapilates.com",
+        "subject": "AuraPilates Reminder: Peak Morning Reformer",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "WhatsApp Verify Client",
+            "Peak Morning Reformer",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1"
+        ],
+        "status": "sent_simulated",
+        "email_message_id": "mail_sim_6b24e01561ae8",
+        "timestamp": "2026-12-18T12:56:13+05:30",
+        "mode": "local_fallback",
+        "id": "f5e39c99-2cb5-48c7-a47b-c853bf78d439",
+        "created_at": "2026-12-18T12:56:13+05:30",
+        "updated_at": "2026-12-18T12:56:13+05:30"
+    },
+    "51157070-7203-4929-a06c-4bbc368248d6": {
+        "email": "rohan.gupta@gmail.com",
+        "subject": "AuraPilates Reminder: Morning Reformer Session",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Rohan Gupta",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "email_message_id": "mail_sim_6b24e5f0918ac",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "51157070-7203-4929-a06c-4bbc368248d6",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "712a8c36-ea18-4067-bbdc-9e9cc03f603a": {
+        "email": "meera.patel@gmail.com",
+        "subject": "AuraPilates Reminder: Morning Reformer Session",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Meera Patel",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "email_message_id": "mail_sim_6b24e5f095fa1",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "712a8c36-ea18-4067-bbdc-9e9cc03f603a",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "fc9a2c77-6758-4057-8794-a89f640d05ad": {
+        "email": "neha.kapoor@gmail.com",
+        "subject": "AuraPilates Reminder: Morning Reformer Session",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Neha Kapoor",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "email_message_id": "mail_sim_6b24e5f09ba66",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "fc9a2c77-6758-4057-8794-a89f640d05ad",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "ca6f9ccf-7244-4c80-8d0b-d6ceb7024b81": {
+        "email": "tanvi.shah@gmail.com",
+        "subject": "AuraPilates Reminder: Morning Reformer Session",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Tanvi Shah",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "email_message_id": "mail_sim_6b24e5f0a1b0a",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "ca6f9ccf-7244-4c80-8d0b-d6ceb7024b81",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "60381e2c-26da-413e-ada3-1f9d88f304ad": {
+        "email": "ritu.saxena@gmail.com",
+        "subject": "AuraPilates Reminder: Morning Reformer Session",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Ritu Saxena",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "email_message_id": "mail_sim_6b24e5f0b50f8",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "60381e2c-26da-413e-ada3-1f9d88f304ad",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "cf207ce3-a721-4d69-87b8-9e719cdae875": {
+        "email": "tara.sundaram@gmail.com",
+        "subject": "AuraPilates Reminder: Morning Reformer Session",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Tara Sundaram",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "email_message_id": "mail_sim_6b24e5f0c3ffc",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "cf207ce3-a721-4d69-87b8-9e719cdae875",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "66f7ac6f-8603-4ff4-9ea2-450606106336": {
+        "email": "pallavi.sen@gmail.com",
+        "subject": "AuraPilates Reminder: Morning Reformer Session",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Pallavi Sen",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "email_message_id": "mail_sim_6b24e5f0cc42c",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "66f7ac6f-8603-4ff4-9ea2-450606106336",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "0e52b219-675c-47ea-8069-a874e17e7494": {
+        "email": "mohit.pillai@gmail.com",
+        "subject": "AuraPilates Reminder: Morning Reformer Session",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Mohit Pillai",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "email_message_id": "mail_sim_6b24e5f0de8cd",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "0e52b219-675c-47ea-8069-a874e17e7494",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    }
+}

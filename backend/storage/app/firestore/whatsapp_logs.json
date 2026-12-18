@@ -1,0 +1,411 @@
+{
+    "37f95802-54db-4bdc-9b81-1f2889d66673": {
+        "phone": "919820000001",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Priya Sharma",
+            "Dawn Reformer Flow",
+            "Today at 06:30 AM - 07:25 AM",
+            "Aura Studio (Natasha Mehta)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6aef975862ac3",
+        "timestamp": "2026-11-08T02:55:44+05:30",
+        "mode": "local_fallback",
+        "id": "37f95802-54db-4bdc-9b81-1f2889d66673",
+        "created_at": "2026-11-08T02:55:44+05:30",
+        "updated_at": "2026-11-08T02:55:44+05:30"
+    },
+    "9f8e51c3-4c6a-442f-b998-cb9f25fb6c33": {
+        "phone": "919821100001",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Natasha Mehta",
+            "Session Manifest: Dawn Reformer Flow",
+            "Today at 06:30 AM - 07:25 AM",
+            "Member: Priya Sharma"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6aef975867556",
+        "timestamp": "2026-11-08T02:55:44+05:30",
+        "mode": "local_fallback",
+        "id": "9f8e51c3-4c6a-442f-b998-cb9f25fb6c33",
+        "created_at": "2026-11-08T02:55:44+05:30",
+        "updated_at": "2026-11-08T02:55:44+05:30"
+    },
+    "64acea10-7f06-4e69-a3ee-079361fad0ce": {
+        "phone": "919820000006",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Sunita Rao",
+            "Prenatal & Pelvic Health Mat",
+            "Today at 08:30 AM - 09:25 AM",
+            "Aura Studio (Zara Fernandez)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6aef975869048",
+        "timestamp": "2026-11-08T02:55:44+05:30",
+        "mode": "local_fallback",
+        "id": "64acea10-7f06-4e69-a3ee-079361fad0ce",
+        "created_at": "2026-11-08T02:55:44+05:30",
+        "updated_at": "2026-11-08T02:55:44+05:30"
+    },
+    "ca83249b-e73e-4134-92a8-a2a4879f2664": {
+        "phone": "919821100003",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Zara Fernandez",
+            "Session Manifest: Prenatal & Pelvic Health Mat",
+            "Today at 08:30 AM - 09:25 AM",
+            "Member: Sunita Rao"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6aef97586cd3f",
+        "timestamp": "2026-11-08T02:55:44+05:30",
+        "mode": "local_fallback",
+        "id": "ca83249b-e73e-4134-92a8-a2a4879f2664",
+        "created_at": "2026-11-08T02:55:44+05:30",
+        "updated_at": "2026-11-08T02:55:44+05:30"
+    },
+    "aec3a3c9-aba3-4060-a246-0656448ddb42": {
+        "phone": "919820000011",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Pooja Verma",
+            "Evening Power Reformer",
+            "Today at 06:00 PM - 06:55 PM",
+            "Aura Studio (Devansh Mathur)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6aef975871bee",
+        "timestamp": "2026-11-08T02:55:44+05:30",
+        "mode": "local_fallback",
+        "id": "aec3a3c9-aba3-4060-a246-0656448ddb42",
+        "created_at": "2026-11-08T02:55:44+05:30",
+        "updated_at": "2026-11-08T02:55:44+05:30"
+    },
+    "8146569b-2deb-40fd-a083-9d44b7002e5d": {
+        "phone": "919821100002",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Devansh Mathur",
+            "Session Manifest: Evening Power Reformer",
+            "Today at 06:00 PM - 06:55 PM",
+            "Member: Pooja Verma"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6aef9758755ec",
+        "timestamp": "2026-11-08T02:55:44+05:30",
+        "mode": "local_fallback",
+        "id": "8146569b-2deb-40fd-a083-9d44b7002e5d",
+        "created_at": "2026-11-08T02:55:44+05:30",
+        "updated_at": "2026-11-08T02:55:44+05:30"
+    },
+    "cde3a6f5-c0f6-4e8b-a329-bbf3b6224bea": {
+        "phone": "919820000016",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Tanvi Shah",
+            "Dawn Reformer Flow",
+            "Today at 06:30 AM - 07:25 AM",
+            "Aura Studio (Natasha Mehta)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6aef975879ad7",
+        "timestamp": "2026-11-08T02:55:44+05:30",
+        "mode": "local_fallback",
+        "id": "cde3a6f5-c0f6-4e8b-a329-bbf3b6224bea",
+        "created_at": "2026-11-08T02:55:44+05:30",
+        "updated_at": "2026-11-08T02:55:44+05:30"
+    },
+    "9974463e-0c9d-4b63-9ce2-11c4b2b99ef5": {
+        "phone": "919821100001",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Natasha Mehta",
+            "Session Manifest: Dawn Reformer Flow",
+            "Today at 06:30 AM - 07:25 AM",
+            "Member: Tanvi Shah"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6aef97587eafc",
+        "timestamp": "2026-11-08T02:55:44+05:30",
+        "mode": "local_fallback",
+        "id": "9974463e-0c9d-4b63-9ce2-11c4b2b99ef5",
+        "created_at": "2026-11-08T02:55:44+05:30",
+        "updated_at": "2026-11-08T02:55:44+05:30"
+    },
+    "0e3916ee-1b9a-4f6c-8987-078950d1350a": {
+        "phone": "919800000003",
+        "template": "text",
+        "params": {
+            "body": "Your AuraPilates verification code is: 950794. Valid for 5 minutes."
+        },
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6aef97c3e9315",
+        "timestamp": "2026-11-08T02:57:31+05:30",
+        "mode": "local_fallback",
+        "id": "0e3916ee-1b9a-4f6c-8987-078950d1350a",
+        "created_at": "2026-11-08T02:57:31+05:30",
+        "updated_at": "2026-11-08T02:57:31+05:30"
+    },
+    "79cfe8c2-7024-427e-9bb7-75f63327eb31": {
+        "phone": "919800000003",
+        "template": "pilates_announcement",
+        "params": [
+            "Client Demo",
+            "Weekend Mat & Tibetan Sound Bath",
+            "Interest confirmed for 2026-11-14 (Saturday 10:00 AM - 12:00 PM). Studio fee: \u20b91,500."
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24dbaf68272",
+        "timestamp": "2026-12-18T12:37:27+05:30",
+        "mode": "local_fallback",
+        "id": "79cfe8c2-7024-427e-9bb7-75f63327eb31",
+        "created_at": "2026-12-18T12:37:29+05:30",
+        "updated_at": "2026-12-18T12:37:29+05:30"
+    },
+    "8a184640-24b1-4835-8f8a-caf0745402d5": {
+        "phone": "919800000003",
+        "template": "text",
+        "params": {
+            "body": "Your AuraPilates verification code is: 842236. Valid for 5 minutes."
+        },
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24dc86e5655",
+        "timestamp": "2026-12-18T12:41:02+05:30",
+        "mode": "local_fallback",
+        "id": "8a184640-24b1-4835-8f8a-caf0745402d5",
+        "created_at": "2026-12-18T12:41:04+05:30",
+        "updated_at": "2026-12-18T12:41:04+05:30"
+    },
+    "b92278ff-31cf-46d0-81ec-a3ca69882982": {
+        "phone": "919800000003",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Client Demo",
+            "Dawn Reformer Flow",
+            "2026-12-19 at 06:30 AM",
+            "Trainer Demo"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24dccf2f380",
+        "timestamp": "2026-12-18T12:42:15+05:30",
+        "mode": "local_fallback",
+        "id": "b92278ff-31cf-46d0-81ec-a3ca69882982",
+        "created_at": "2026-12-18T12:42:15+05:30",
+        "updated_at": "2026-12-18T12:42:15+05:30"
+    },
+    "6601d0a5-fc93-454a-8123-8c806311f24a": {
+        "phone": "919800000003",
+        "template": "text",
+        "params": {
+            "body": "Your AuraPilates verification code is: 719901. Valid for 5 minutes."
+        },
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24dd04bc535",
+        "timestamp": "2026-12-18T12:43:08+05:30",
+        "mode": "local_fallback",
+        "id": "6601d0a5-fc93-454a-8123-8c806311f24a",
+        "created_at": "2026-12-18T12:43:08+05:30",
+        "updated_at": "2026-12-18T12:43:08+05:30"
+    },
+    "7ec54c8f-8b44-4fb2-9c45-126c5f8f41f3": {
+        "phone": "919800000001",
+        "template": "text",
+        "params": {
+            "body": "Your AuraPilates verification code is: 586232. Valid for 5 minutes."
+        },
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24dd824ce3e",
+        "timestamp": "2026-12-18T12:45:14+05:30",
+        "mode": "local_fallback",
+        "id": "7ec54c8f-8b44-4fb2-9c45-126c5f8f41f3",
+        "created_at": "2026-12-18T12:45:14+05:30",
+        "updated_at": "2026-12-18T12:45:14+05:30"
+    },
+    "de645aa0-d554-43d9-9840-8116e2af1db4": {
+        "phone": "919800000001",
+        "template": "text",
+        "params": {
+            "body": "Your AuraPilates verification code is: 551707. Valid for 5 minutes."
+        },
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24dd82d4ac3",
+        "timestamp": "2026-12-18T12:45:14+05:30",
+        "mode": "local_fallback",
+        "id": "de645aa0-d554-43d9-9840-8116e2af1db4",
+        "created_at": "2026-12-18T12:45:14+05:30",
+        "updated_at": "2026-12-18T12:45:14+05:30"
+    },
+    "51f3fdd6-139f-456a-820d-89e7c94d8097": {
+        "phone": "919028338338",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "WhatsApp Verify Client",
+            "Peak Morning Reformer (07:30 AM)",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24de28f1afa",
+        "timestamp": "2026-12-18T12:48:00+05:30",
+        "mode": "local_fallback",
+        "id": "51f3fdd6-139f-456a-820d-89e7c94d8097",
+        "created_at": "2026-12-18T12:48:01+05:30",
+        "updated_at": "2026-12-18T12:48:01+05:30"
+    },
+    "e5031e59-1c02-4266-8e3a-092f74d2d92d": {
+        "phone": "919028338338",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "WhatsApp Verify Client",
+            "Peak Morning Reformer",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24e01510d6c",
+        "timestamp": "2026-12-18T12:56:13+05:30",
+        "mode": "local_fallback",
+        "id": "e5031e59-1c02-4266-8e3a-092f74d2d92d",
+        "created_at": "2026-12-18T12:56:13+05:30",
+        "updated_at": "2026-12-18T12:56:13+05:30"
+    },
+    "bd57a7c3-4049-4f97-b8cf-a4f9f0b1081e": {
+        "phone": "919820000004",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Rohan Gupta",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24e5f06115d",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "bd57a7c3-4049-4f97-b8cf-a4f9f0b1081e",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "13c07a03-f667-4912-a098-cb543b6c5f75": {
+        "phone": "919820000008",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Meera Patel",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24e5f09202e",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "13c07a03-f667-4912-a098-cb543b6c5f75",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "47084056-0b1f-43c8-91c8-581bead527c7": {
+        "phone": "919820000012",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Neha Kapoor",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24e5f0994f8",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "47084056-0b1f-43c8-91c8-581bead527c7",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "104137c8-1a53-4ca0-9dda-af881e914401": {
+        "phone": "919820000016",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Tanvi Shah",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24e5f0a1349",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "104137c8-1a53-4ca0-9dda-af881e914401",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "931e01d4-77e6-4da2-ae5d-cca0ad540a6f": {
+        "phone": "919820000020",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Ritu Saxena",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24e5f0b49da",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "931e01d4-77e6-4da2-ae5d-cca0ad540a6f",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "c9bb8f78-e824-4080-842a-204489b4bdb9": {
+        "phone": "919820000024",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Tara Sundaram",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24e5f0c37e0",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "c9bb8f78-e824-4080-842a-204489b4bdb9",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "473b07c6-44c8-4c38-9e45-b210f73d5d1f": {
+        "phone": "919820000028",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Pallavi Sen",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24e5f0cbb8a",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "473b07c6-44c8-4c38-9e45-b210f73d5d1f",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    },
+    "96c72664-1f4d-4717-9555-730006c353ca": {
+        "phone": "919820000032",
+        "template": "pilates_schedule_reminder",
+        "params": [
+            "Mohit Pillai",
+            "Morning Reformer Session",
+            "Tomorrow at 07:30 AM",
+            "Aura Studio 1 (Reformer Bay)"
+        ],
+        "status": "sent_simulated",
+        "meta_message_id": "wamid_sim_6b24e5f0ccb97",
+        "timestamp": "2026-12-18T13:21:12+05:30",
+        "mode": "local_fallback",
+        "id": "96c72664-1f4d-4717-9555-730006c353ca",
+        "created_at": "2026-12-18T13:21:12+05:30",
+        "updated_at": "2026-12-18T13:21:12+05:30"
+    }
+}

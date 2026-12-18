@@ -1,0 +1,392 @@
+{
+    "1f821c89-efc0-4915-b8d0-70b46223a98a": {
+        "injuries": "Mild wrist strain on right carpal tunnel.",
+        "spinal_conditions": "Scoliosis (18 degree Thoracic C-curve right). Asymmetrical shoulder heights.",
+        "surgeries": "None",
+        "pregnancy_status": "Post-natal (7 months postpartum). Diastasis recti healed to 1 finger width.",
+        "flexibility_notes": "Hypermobile hip flexors; watch for hyperextension.",
+        "emergency_contact": {
+            "name": "Dr. R. Desai",
+            "phone": "+919822334455",
+            "relation": "Father"
+        },
+        "user_id": "1f821c89-efc0-4915-b8d0-70b46223a98a",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "1f821c89-efc0-4915-b8d0-70b46223a98a"
+    },
+    "3e6a964e-0bcd-4f4b-b56e-a6eb4ad9da38": {
+        "injuries": "Chronic neck stiffness from long computer desk hours.",
+        "spinal_conditions": "Cervical spondylosis (C5-C6). Needs extra headrest cushion on reformer carriage.",
+        "surgeries": "None",
+        "pregnancy_status": "Pre-natal (Second trimester, 20 weeks). Avoid lying flat on back for > 3 minutes.",
+        "flexibility_notes": "Relaxin hormone elevated, keep range of motion controlled.",
+        "emergency_contact": {
+            "name": "Aman Gupta",
+            "phone": "+919833445566",
+            "relation": "Husband"
+        },
+        "user_id": "3e6a964e-0bcd-4f4b-b56e-a6eb4ad9da38",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "3e6a964e-0bcd-4f4b-b56e-a6eb4ad9da38"
+    },
+    "754d024a-cf76-44a1-83e8-76253e9cebf7": {
+        "injuries": "Right ankle sprain recovery; restricted inversion/eversion.",
+        "spinal_conditions": "None reported.",
+        "surgeries": "Appendectomy (2018).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "General lower body tightness; benefits from reformer feet-in-straps series.",
+        "emergency_contact": {
+            "name": "Sunil Joshi",
+            "phone": "+919844556677",
+            "relation": "Brother"
+        },
+        "user_id": "754d024a-cf76-44a1-83e8-76253e9cebf7",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "754d024a-cf76-44a1-83e8-76253e9cebf7"
+    },
+    "edd68ca5-b46f-4844-b6ba-9b9a43f0d215": {
+        "injuries": "Left shoulder impingement during overhead press; avoids full arm weight bearing on short box.",
+        "spinal_conditions": "L4-L5 disc protrusion diagnosed in 2023. Needs lumbar spine neutral, avoid aggressive spinal flexion.",
+        "surgeries": "Right arthroscopic knee repair (2021).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Tight hamstrings and psoas; requires footbar extender.",
+        "emergency_contact": {
+            "name": "Kunal Sharma",
+            "phone": "+919811223344",
+            "relation": "Spouse"
+        },
+        "user_id": "edd68ca5-b46f-4844-b6ba-9b9a43f0d215",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "edd68ca5-b46f-4844-b6ba-9b9a43f0d215"
+    },
+    "ba16f3c5-7147-4672-83b0-b014271d542d": {
+        "injuries": "Mild wrist strain on right carpal tunnel.",
+        "spinal_conditions": "Scoliosis (18 degree Thoracic C-curve right). Asymmetrical shoulder heights.",
+        "surgeries": "None",
+        "pregnancy_status": "Post-natal (7 months postpartum). Diastasis recti healed to 1 finger width.",
+        "flexibility_notes": "Hypermobile hip flexors; watch for hyperextension.",
+        "emergency_contact": {
+            "name": "Dr. R. Desai",
+            "phone": "+919822334455",
+            "relation": "Father"
+        },
+        "user_id": "ba16f3c5-7147-4672-83b0-b014271d542d",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "ba16f3c5-7147-4672-83b0-b014271d542d"
+    },
+    "b4946efb-b5e7-41a6-ac8a-879a37b254f4": {
+        "injuries": "Chronic neck stiffness from long computer desk hours.",
+        "spinal_conditions": "Cervical spondylosis (C5-C6). Needs extra headrest cushion on reformer carriage.",
+        "surgeries": "None",
+        "pregnancy_status": "Pre-natal (Second trimester, 20 weeks). Avoid lying flat on back for > 3 minutes.",
+        "flexibility_notes": "Relaxin hormone elevated, keep range of motion controlled.",
+        "emergency_contact": {
+            "name": "Aman Gupta",
+            "phone": "+919833445566",
+            "relation": "Husband"
+        },
+        "user_id": "b4946efb-b5e7-41a6-ac8a-879a37b254f4",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "b4946efb-b5e7-41a6-ac8a-879a37b254f4"
+    },
+    "f5641624-4a2d-483f-ab0e-dbd50a3a238a": {
+        "injuries": "Bilateral plantar fasciitis.",
+        "spinal_conditions": "Mild lordosis with anterior pelvic tilt.",
+        "surgeries": "None",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Hamstrings extremely tight.",
+        "emergency_contact": {
+            "name": "Deepa Rao",
+            "phone": "+919855667788",
+            "relation": "Mother"
+        },
+        "user_id": "f5641624-4a2d-483f-ab0e-dbd50a3a238a",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "f5641624-4a2d-483f-ab0e-dbd50a3a238a"
+    },
+    "7e7309de-35b3-4e5a-bbd0-20bf9db1722b": {
+        "injuries": "Left shoulder impingement during overhead press; avoids full arm weight bearing on short box.",
+        "spinal_conditions": "L4-L5 disc protrusion diagnosed in 2023. Needs lumbar spine neutral, avoid aggressive spinal flexion.",
+        "surgeries": "Right arthroscopic knee repair (2021).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Tight hamstrings and psoas; requires footbar extender.",
+        "emergency_contact": {
+            "name": "Kunal Sharma",
+            "phone": "+919811223344",
+            "relation": "Spouse"
+        },
+        "user_id": "7e7309de-35b3-4e5a-bbd0-20bf9db1722b",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "7e7309de-35b3-4e5a-bbd0-20bf9db1722b"
+    },
+    "6192f6ed-c57f-4d24-acb1-f4471a7f1d0b": {
+        "injuries": "Mild wrist strain on right carpal tunnel.",
+        "spinal_conditions": "Scoliosis (18 degree Thoracic C-curve right). Asymmetrical shoulder heights.",
+        "surgeries": "None",
+        "pregnancy_status": "Post-natal (7 months postpartum). Diastasis recti healed to 1 finger width.",
+        "flexibility_notes": "Hypermobile hip flexors; watch for hyperextension.",
+        "emergency_contact": {
+            "name": "Dr. R. Desai",
+            "phone": "+919822334455",
+            "relation": "Father"
+        },
+        "user_id": "6192f6ed-c57f-4d24-acb1-f4471a7f1d0b",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "6192f6ed-c57f-4d24-acb1-f4471a7f1d0b"
+    },
+    "b5d3fa40-3f59-43a9-b43b-8256f3f547eb": {
+        "injuries": "Right ankle sprain recovery; restricted inversion/eversion.",
+        "spinal_conditions": "None reported.",
+        "surgeries": "Appendectomy (2018).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "General lower body tightness; benefits from reformer feet-in-straps series.",
+        "emergency_contact": {
+            "name": "Sunil Joshi",
+            "phone": "+919844556677",
+            "relation": "Brother"
+        },
+        "user_id": "b5d3fa40-3f59-43a9-b43b-8256f3f547eb",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "b5d3fa40-3f59-43a9-b43b-8256f3f547eb"
+    },
+    "c80f0f71-d46a-45eb-a790-836fb6599c89": {
+        "injuries": "Bilateral plantar fasciitis.",
+        "spinal_conditions": "Mild lordosis with anterior pelvic tilt.",
+        "surgeries": "None",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Hamstrings extremely tight.",
+        "emergency_contact": {
+            "name": "Deepa Rao",
+            "phone": "+919855667788",
+            "relation": "Mother"
+        },
+        "user_id": "c80f0f71-d46a-45eb-a790-836fb6599c89",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "c80f0f71-d46a-45eb-a790-836fb6599c89"
+    },
+    "a9de139a-a55d-48a1-b9a5-fcee0448fc7f": {
+        "injuries": "Left shoulder impingement during overhead press; avoids full arm weight bearing on short box.",
+        "spinal_conditions": "L4-L5 disc protrusion diagnosed in 2023. Needs lumbar spine neutral, avoid aggressive spinal flexion.",
+        "surgeries": "Right arthroscopic knee repair (2021).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Tight hamstrings and psoas; requires footbar extender.",
+        "emergency_contact": {
+            "name": "Kunal Sharma",
+            "phone": "+919811223344",
+            "relation": "Spouse"
+        },
+        "user_id": "a9de139a-a55d-48a1-b9a5-fcee0448fc7f",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "a9de139a-a55d-48a1-b9a5-fcee0448fc7f"
+    },
+    "17b083cb-3155-44bf-bf34-ea5a3a3fef32": {
+        "injuries": "Chronic neck stiffness from long computer desk hours.",
+        "spinal_conditions": "Cervical spondylosis (C5-C6). Needs extra headrest cushion on reformer carriage.",
+        "surgeries": "None",
+        "pregnancy_status": "Pre-natal (Second trimester, 20 weeks). Avoid lying flat on back for > 3 minutes.",
+        "flexibility_notes": "Relaxin hormone elevated, keep range of motion controlled.",
+        "emergency_contact": {
+            "name": "Aman Gupta",
+            "phone": "+919833445566",
+            "relation": "Husband"
+        },
+        "user_id": "17b083cb-3155-44bf-bf34-ea5a3a3fef32",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "17b083cb-3155-44bf-bf34-ea5a3a3fef32"
+    },
+    "1d5cb671-62b0-42dd-9313-6b9a8017e709": {
+        "injuries": "Right ankle sprain recovery; restricted inversion/eversion.",
+        "spinal_conditions": "None reported.",
+        "surgeries": "Appendectomy (2018).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "General lower body tightness; benefits from reformer feet-in-straps series.",
+        "emergency_contact": {
+            "name": "Sunil Joshi",
+            "phone": "+919844556677",
+            "relation": "Brother"
+        },
+        "user_id": "1d5cb671-62b0-42dd-9313-6b9a8017e709",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "1d5cb671-62b0-42dd-9313-6b9a8017e709"
+    },
+    "9c838471-b72c-4c27-9e03-3606585f6bd9": {
+        "injuries": "Bilateral plantar fasciitis.",
+        "spinal_conditions": "Mild lordosis with anterior pelvic tilt.",
+        "surgeries": "None",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Hamstrings extremely tight.",
+        "emergency_contact": {
+            "name": "Deepa Rao",
+            "phone": "+919855667788",
+            "relation": "Mother"
+        },
+        "user_id": "9c838471-b72c-4c27-9e03-3606585f6bd9",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "9c838471-b72c-4c27-9e03-3606585f6bd9"
+    },
+    "603e1100-3158-4331-83b7-7de02134db9e": {
+        "injuries": "Mild wrist strain on right carpal tunnel.",
+        "spinal_conditions": "Scoliosis (18 degree Thoracic C-curve right). Asymmetrical shoulder heights.",
+        "surgeries": "None",
+        "pregnancy_status": "Post-natal (7 months postpartum). Diastasis recti healed to 1 finger width.",
+        "flexibility_notes": "Hypermobile hip flexors; watch for hyperextension.",
+        "emergency_contact": {
+            "name": "Dr. R. Desai",
+            "phone": "+919822334455",
+            "relation": "Father"
+        },
+        "user_id": "603e1100-3158-4331-83b7-7de02134db9e",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "603e1100-3158-4331-83b7-7de02134db9e"
+    },
+    "58e678c7-12cb-497f-ac82-1279d3466a44": {
+        "injuries": "Chronic neck stiffness from long computer desk hours.",
+        "spinal_conditions": "Cervical spondylosis (C5-C6). Needs extra headrest cushion on reformer carriage.",
+        "surgeries": "None",
+        "pregnancy_status": "Pre-natal (Second trimester, 20 weeks). Avoid lying flat on back for > 3 minutes.",
+        "flexibility_notes": "Relaxin hormone elevated, keep range of motion controlled.",
+        "emergency_contact": {
+            "name": "Aman Gupta",
+            "phone": "+919833445566",
+            "relation": "Husband"
+        },
+        "user_id": "58e678c7-12cb-497f-ac82-1279d3466a44",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "58e678c7-12cb-497f-ac82-1279d3466a44"
+    },
+    "505009aa-591e-487a-b15e-0527173c052e": {
+        "injuries": "Right ankle sprain recovery; restricted inversion/eversion.",
+        "spinal_conditions": "None reported.",
+        "surgeries": "Appendectomy (2018).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "General lower body tightness; benefits from reformer feet-in-straps series.",
+        "emergency_contact": {
+            "name": "Sunil Joshi",
+            "phone": "+919844556677",
+            "relation": "Brother"
+        },
+        "user_id": "505009aa-591e-487a-b15e-0527173c052e",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "505009aa-591e-487a-b15e-0527173c052e"
+    },
+    "2c6814c9-62c1-4c50-bf9f-0bcb9064ae91": {
+        "injuries": "Left shoulder impingement during overhead press; avoids full arm weight bearing on short box.",
+        "spinal_conditions": "L4-L5 disc protrusion diagnosed in 2023. Needs lumbar spine neutral, avoid aggressive spinal flexion.",
+        "surgeries": "Right arthroscopic knee repair (2021).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Tight hamstrings and psoas; requires footbar extender.",
+        "emergency_contact": {
+            "name": "Kunal Sharma",
+            "phone": "+919811223344",
+            "relation": "Spouse"
+        },
+        "user_id": "2c6814c9-62c1-4c50-bf9f-0bcb9064ae91",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "2c6814c9-62c1-4c50-bf9f-0bcb9064ae91"
+    },
+    "d9985637-c5c1-4625-a3ab-521208a41934": {
+        "injuries": "Mild wrist strain on right carpal tunnel.",
+        "spinal_conditions": "Scoliosis (18 degree Thoracic C-curve right). Asymmetrical shoulder heights.",
+        "surgeries": "None",
+        "pregnancy_status": "Post-natal (7 months postpartum). Diastasis recti healed to 1 finger width.",
+        "flexibility_notes": "Hypermobile hip flexors; watch for hyperextension.",
+        "emergency_contact": {
+            "name": "Dr. R. Desai",
+            "phone": "+919822334455",
+            "relation": "Father"
+        },
+        "user_id": "d9985637-c5c1-4625-a3ab-521208a41934",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "d9985637-c5c1-4625-a3ab-521208a41934"
+    },
+    "e0235f0b-6eb4-4ab1-a3ec-d682a3096114": {
+        "injuries": "Chronic neck stiffness from long computer desk hours.",
+        "spinal_conditions": "Cervical spondylosis (C5-C6). Needs extra headrest cushion on reformer carriage.",
+        "surgeries": "None",
+        "pregnancy_status": "Pre-natal (Second trimester, 20 weeks). Avoid lying flat on back for > 3 minutes.",
+        "flexibility_notes": "Relaxin hormone elevated, keep range of motion controlled.",
+        "emergency_contact": {
+            "name": "Aman Gupta",
+            "phone": "+919833445566",
+            "relation": "Husband"
+        },
+        "user_id": "e0235f0b-6eb4-4ab1-a3ec-d682a3096114",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "e0235f0b-6eb4-4ab1-a3ec-d682a3096114"
+    },
+    "223339fe-527b-4a61-8e39-dec4d950c204": {
+        "injuries": "Bilateral plantar fasciitis.",
+        "spinal_conditions": "Mild lordosis with anterior pelvic tilt.",
+        "surgeries": "None",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Hamstrings extremely tight.",
+        "emergency_contact": {
+            "name": "Deepa Rao",
+            "phone": "+919855667788",
+            "relation": "Mother"
+        },
+        "user_id": "223339fe-527b-4a61-8e39-dec4d950c204",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "223339fe-527b-4a61-8e39-dec4d950c204"
+    },
+    "2445d4bc-1640-4999-800d-f3745315b2c4": {
+        "injuries": "Left shoulder impingement during overhead press; avoids full arm weight bearing on short box.",
+        "spinal_conditions": "L4-L5 disc protrusion diagnosed in 2023. Needs lumbar spine neutral, avoid aggressive spinal flexion.",
+        "surgeries": "Right arthroscopic knee repair (2021).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Tight hamstrings and psoas; requires footbar extender.",
+        "emergency_contact": {
+            "name": "Kunal Sharma",
+            "phone": "+919811223344",
+            "relation": "Spouse"
+        },
+        "user_id": "2445d4bc-1640-4999-800d-f3745315b2c4",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "2445d4bc-1640-4999-800d-f3745315b2c4"
+    },
+    "73852965-53cb-445d-b336-f3281e8a060a": {
+        "injuries": "Mild wrist strain on right carpal tunnel.",
+        "spinal_conditions": "Scoliosis (18 degree Thoracic C-curve right). Asymmetrical shoulder heights.",
+        "surgeries": "None",
+        "pregnancy_status": "Post-natal (7 months postpartum). Diastasis recti healed to 1 finger width.",
+        "flexibility_notes": "Hypermobile hip flexors; watch for hyperextension.",
+        "emergency_contact": {
+            "name": "Dr. R. Desai",
+            "phone": "+919822334455",
+            "relation": "Father"
+        },
+        "user_id": "73852965-53cb-445d-b336-f3281e8a060a",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "73852965-53cb-445d-b336-f3281e8a060a"
+    },
+    "8256faa0-57c6-47e1-8e2b-e26a65a70c8f": {
+        "injuries": "Right ankle sprain recovery; restricted inversion/eversion.",
+        "spinal_conditions": "None reported.",
+        "surgeries": "Appendectomy (2018).",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "General lower body tightness; benefits from reformer feet-in-straps series.",
+        "emergency_contact": {
+            "name": "Sunil Joshi",
+            "phone": "+919844556677",
+            "relation": "Brother"
+        },
+        "user_id": "8256faa0-57c6-47e1-8e2b-e26a65a70c8f",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "8256faa0-57c6-47e1-8e2b-e26a65a70c8f"
+    },
+    "d0cf54aa-1b0f-4758-a6b3-6e6f1b107edf": {
+        "injuries": "Bilateral plantar fasciitis.",
+        "spinal_conditions": "Mild lordosis with anterior pelvic tilt.",
+        "surgeries": "None",
+        "pregnancy_status": "Not applicable",
+        "flexibility_notes": "Hamstrings extremely tight.",
+        "emergency_contact": {
+            "name": "Deepa Rao",
+            "phone": "+919855667788",
+            "relation": "Mother"
+        },
+        "user_id": "d0cf54aa-1b0f-4758-a6b3-6e6f1b107edf",
+        "updated_at": "2026-11-08T02:55:35+05:30",
+        "id": "d0cf54aa-1b0f-4758-a6b3-6e6f1b107edf"
+    }
+}
